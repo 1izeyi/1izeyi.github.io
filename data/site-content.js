@@ -45,6 +45,26 @@ export default {
   publications: [
     {
       title:
+        "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      venue: "arXiv 2026",
+      image: "assets/images/roboagentlab.jpg",
+      link: "https://roboagentlab.github.io/",
+      authors: [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Zeyi Li (12th)",
+        "Jianfei Yang",
+        "Shuicheng Yan",
+      ],
+      highlightAuthors: ["Zeyi Li (12th)"],
+      coFirstAuthors: ["Jingxiang Guo", "Jiaqi Bai", "Weize Li", "Yujie Zang"],
+      correspondingAuthors: ["Jianfei Yang", "Shuicheng Yan"],
+      note: "",
+    },
+    {
+      title:
         "LeHome: A Simulation Environment for Deformable Object Manipulation in Household Scenarios",
       venue: "ICRA 2026",
       image: "assets/images/lehome.png",
